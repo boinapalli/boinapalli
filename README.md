@@ -1,10 +1,10 @@
 # Hi, I'm Narasimha Boinapalli 👋
 
-**Senior AI & Data Engineer** building enterprise data platforms and agentic AI automation across Snowflake, SAP, and Microsoft Fabric.
+**Senior AI & Data Architect** building enterprise data platforms and agentic AI automation across Microsoft Fabric, Snowflake, Salesforce, SAP, Azure, and  Microsoft Foundry.
 
 19+ years across data warehousing, cloud analytics, data engineering, and AI/ML, with 20+ peer-reviewed publications on agentic AI, cloud computing, and algorithmic trading.
 
-- 🔭 Currently: Sr. AI Data Engineer at **Weisiger Group**, leading enterprise DataOps, AI engineering, and analytics modernization across Snowflake, SAP S/4HANA, SAP Datasphere, and Microsoft Fabric.
+- 🔭 Currently: Sr. AI Data Architect at **Weisiger Group**, leading enterprise DataOps, AI engineering, and analytics modernization across Azure, Snowflake, SAP S/4HANA, SAP Datasphere, and Microsoft Fabric.
 - 🤖 Building agentic AI workflows with LangChain, LangGraph, MCP, Snowflake Cortex, and Anthropic Claude for enterprise automation.
 - 📚 Published researcher: Google Scholar shows 594+ citations, h-index 15, i10-index 17.
 - 🏆 Senior Member, IEEE · CRF Research Excellence Award 2025.
@@ -16,7 +16,7 @@
 
 **Data Platforms:** Snowflake, Microsoft Fabric, Databricks, SAP S/4HANA, SAP Datasphere, Spark, Talend
 
-**Cloud:** AWS, Azure, GCP
+**Cloud:** AWS, Azure
 
 **Languages:** Python, SQL, Java, Scala
 
