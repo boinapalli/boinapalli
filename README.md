@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Narasimha Boinapalli 👋
 
-<!--
-**boinapalli/boinapalli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior AI & Data Engineer** building enterprise data platforms and agentic AI automation across Snowflake, SAP, and Microsoft Fabric.
 
-Here are some ideas to get you started:
+19+ years across data warehousing, cloud analytics, data engineering, and AI/ML, with 20+ peer-reviewed publications on agentic AI, cloud computing, and algorithmic trading.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently: Sr. AI Data Engineer at **Weisiger Group**, leading enterprise DataOps, AI engineering, and analytics modernization across Snowflake, SAP S/4HANA, SAP Datasphere, and Microsoft Fabric.
+- 🤖 Building agentic AI workflows with LangChain, LangGraph, MCP, Snowflake Cortex, and Anthropic Claude for enterprise automation.
+- 📚 Published researcher: Google Scholar shows 594+ citations, h-index 15, i10-index 17.
+- 🏆 Senior Member, IEEE · CRF Research Excellence Award 2025.
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/b-narasimharao/).
+
+## Tech Stack
+
+**AI/ML:** LangChain, LangGraph, RAG, Multi-agent systems, Snowflake Cortex, Microsoft Foundry, Amazon Bedrock, Anthropic Claude, Azure OpenAI, MCP
+
+**Data Platforms:** Snowflake, Microsoft Fabric, Databricks, SAP S/4HANA, SAP Datasphere, Spark, Talend
+
+**Cloud:** AWS, Azure, GCP
+
+**Languages:** Python, SQL, Java, Scala
+
+## Certifications
+
+Snowflake Certified Associate · PMP® · Databricks Generative AI Fundamentals · Microsoft Azure Data Engineer Associate · Azure AI-900 / AZ-400 / AZ-204 · Talend Big Data & Administration (v6)
+
+## Publications & Profiles
+
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=1jVONKgAAAAJ) · [ORCID](https://orcid.org/0009-0001-4198-139X) · [ResearchGate](https://www.researchgate.net/profile/Narasimha-Boinapalli) · [LinkedIn](https://www.linkedin.com/in/b-narasimharao/)
