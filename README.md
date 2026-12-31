@@ -22,7 +22,7 @@
 
 ## Certifications
 
-PMP® · SnowPro core Certified · Databricks Generative AI Fundamentals · Microsoft Azure Data Engineer Associate · Azure AI-900 / AZ-400 / AZ-204 / AZ-104 / DP-200 & 201 · Talend Big Data & Administration (v6)
+PMP® · SnowPro core · Databricks Generative AI · Microsoft Azure Data Engineer Associate · Azure AI-900 / AZ-400 / AZ-204 / AZ-104 / DP-200 & 201 · Talend Big Data & Administration (v6)
 
 ## Publications & Profiles
 
