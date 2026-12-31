@@ -6,7 +6,7 @@
 
 - 🔭 Currently: Sr. AI Data Architect at **Weisiger Group**, leading enterprise DataOps, AI engineering, and analytics modernization across Azure, Snowflake, SAP S/4HANA, SAP Datasphere, and Microsoft Fabric.
 - 🤖 Building agentic AI workflows with LangChain, LangGraph, MCP, Snowflake Cortex, Copilot and Anthropic Claude for enterprise automation.
-- 📚 Published researcher: Google Scholar shows 594+ citations, h-index 15, i10-index 17.
+- 📚 Published researcher: Google Scholar shows 600+ citations, h-index 15, i10-index 17.
 - 🏆 Senior Member, IEEE · CRF Research Excellence Award 2025.
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/b-narasimharao/).
 
@@ -22,7 +22,7 @@
 
 ## Certifications
 
-Snowflake Certified Associate · PMP® · Databricks Generative AI Fundamentals · Microsoft Azure Data Engineer Associate · Azure AI-900 / AZ-400 / AZ-204 · Talend Big Data & Administration (v6)
+PMP® · Snowflake Pro core Certified · Databricks Generative AI Fundamentals · Microsoft Azure Data Engineer Associate · Azure AI-900 / AZ-400 / AZ-204 · Talend Big Data & Administration (v6)
 
 ## Publications & Profiles
 
